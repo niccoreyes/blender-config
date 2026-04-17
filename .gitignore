@@ -1,0 +1,35 @@
+# Blender specific
+*.blend1
+*.blend2
+*.blend~
+*.blend.backup
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor specific
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Blender render output (if any)
+/renders/
+/output/
